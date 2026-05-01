@@ -1,0 +1,226 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+  
+  /* Body */
+  body {
+    background: #eef2f7;
+    padding: 20px;
+    color: #333;
+  }
+  
+  /* Container */
+  .container {
+    max-width: 1100px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  }
+  
+  /* Header */
+  h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #1f2937;
+  }
+  
+  /* Top section */
+  .top-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  /* Labels */
+  label {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 5px;
+    display: block;
+  }
+  
+  /* Inputs */
+  input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+    transition: 0.2s;
+  }
+  
+  input:focus, select:focus {
+    border-color: #3b82f6;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(59,130,246,0.2);
+  }
+  
+  /* Buttons */
+  button {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    background: #3b82f6;
+    color: white;
+    transition: 0.2s;
+  }
+  
+  button:hover {
+    background: #2563eb;
+  }
+  
+  /* Secondary button */
+  button.secondary {
+    background: #6b7280;
+  }
+  
+  button.secondary:hover {
+    background: #4b5563;
+  }
+  
+  /* Danger button */
+  button.danger {
+    background: #ef4444;
+  }
+  
+  button.danger:hover {
+    background: #dc2626;
+  }
+  
+  /* Add Row Button */
+  .add-btn {
+    margin-top: 10px;
+    background: #10b981;
+  }
+  
+  .add-btn:hover {
+    background: #059669;
+  }
+  
+  /* Save Button */
+  .save-btn {
+    margin-top: 20px;
+    float: right;
+    background: #3b82f6;
+  }
+  
+  /* Table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow: hidden;
+    border-radius: 10px;
+  }
+  
+  table thead {
+    background: #3b82f6;
+    color: white;
+  }
+  
+  table th {
+    padding: 12px;
+    font-size: 14px;
+    text-align: left;
+  }
+  
+  table td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  /* Row hover */
+  table tbody tr:hover {
+    background: #f9fafb;
+  }
+  
+  /* Totals */
+  .totals {
+    display: flex;
+    justify-content: flex-end;
+    gap: 40px;
+    margin-top: 20px;
+    font-weight: 600;
+    font-size: 15px;
+    color: #111827;
+  }
+  
+  /* Login Box */
+  .login-box {
+    max-width: 400px;
+    margin: 100px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  
+  .login-box input {
+    margin-bottom: 12px;
+  }
+  
+  .login-box button {
+    width: 100%;
+    margin-top: 10px;
+  }
+  
+  /* Filters section */
+  .filters {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  
+  /* Small action buttons */
+  .actions button {
+    padding: 6px 10px;
+    font-size: 12px;
+    margin-right: 5px;
+  }
+  /* Simple layout */
+.simple-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .simple-row div {
+    flex: 1;
+  }
+  
+  /* Clean totals */
+  .simple-totals {
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    font-size: 16px;
+  }
+  
+  /* Table tighter */
+  table th, table td {
+    padding: 8px;
+  }
+  
+  /* Reduce visual noise */
+  input, select {
+    padding: 8px;
+    font-size: 14px;
+  }
+  
+  /* Smaller remove button */
+  table button {
+    padding: 4px 8px;
+    font-size: 12px;
+  }

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Voucher Entry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h2>Voucher Entry</h2>
+
+  <!-- Top Row -->
+  <div class="simple-row">
+    <div>
+      <label>Voucher Type</label>
+      <select id="voucherType" onchange="calculateTotals()">
+        <option value="Payment">Payment</option>
+        <option value="Received">Received</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Date</label>
+      <input type="date" id="date">
+    </div>
+  </div>
+
+  <!-- Narration -->
+  <div style="margin-bottom: 15px;">
+    <label>Narration</label>
+    <input id="narration" value="On Account" onfocus="clearNarration()">
+  </div>
+
+  <!-- Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>Account</th>
+        <th>Amount</th>
+        <th>TDS</th>
+        <th>TDS Type</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody id="rowsTable"></tbody>
+  </table>
+
+  <!-- Add Row -->
+  <button class="add-btn" onclick="addRow()">+ Add Row</button>
+
+  <!-- Totals -->
+  <div class="simple-totals">
+    <span>DR: <b id="dr">0</b></span>
+    <span>CR: <b id="cr">0</b></span>
+  </div>
+
+  <!-- Save -->
+  <button class="save-btn" onclick="saveVoucher()">Save</button>
+
+</div>
+
+<script src="form.js"></script>
+</body>
+</html>
